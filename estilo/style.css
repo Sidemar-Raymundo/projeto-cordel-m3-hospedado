@@ -1,0 +1,103 @@
+@charset "utf-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Passion+One:wght@400;700;900&family=Sriracha&display=swap');
+
+:root {
+    --fonte1: Verdana, Geneva, Tahoma, sans-serif;
+    --fonte2: "Passion One", sans-serif;
+    --fonte3: "Sriracha", cursive;
+
+}
+
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+
+html , body {
+    min-height: 100vh;
+    font-family: var(--fonte1);
+    
+}
+
+header {
+    background-color: black;
+    text-align: center;
+    color: white;
+    padding: 80px;
+    font-variant: small-caps;
+    font-family: var(--fonte2);
+    font-size: 4vw;
+
+}
+header a,footer a {
+    color:  white;
+    text-decoration: none;
+    font-weight: bolder;
+    
+}
+header  a:hover, footer a:hover {
+    color: chocolate;
+}
+
+div.normal {
+    background-color: white;
+    color: black;
+}
+div.foto {
+    background-color: rgba(88, 72, 72, 0.651);
+    color: white;
+    box-shadow: inset 6px 6px  13px 0px rgba(0, 0, 0, 0.726);
+    background-attachment: fixed;
+
+}
+
+div {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+    line-height: 1.8;  /*usar apenas 1.8 sem em ou rem, usa a própria fonte como base de tamanho  */
+    padding-left: 30px;
+    font-family: var(--fonte3);
+}
+
+div > p {
+    padding-bottom: 2em;
+    font-size: clamp(16px, 2vw, 24px);
+    /* line-height: 1.8em; 
+    se eu quiser usar o 1.8em aqui tambem da  */
+}
+
+    
+
+
+div.foto > p {
+    background-color: rgba(8, 0, 2, 0.144);
+   display: inline-block;
+   text-shadow: 1px 1px 0px black;
+   
+
+}
+
+#img {
+    background-image:url(../imagens/background001.jpg) ;
+   background-position: right center;
+   background-size: cover;
+}
+
+#img2 {
+    background-image: url(../imagens/background002.jpg);
+    background-size: cover;
+    
+
+}
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 13px;
+}
+
+
+
